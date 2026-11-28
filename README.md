@@ -6,11 +6,13 @@ Turn "raise a ticket and wait two weeks" into "new service live in 30 minutes".
 
 ## The situation
 
-You've joined the platform team at Linkly, a scale-up with six product squads. Every new service takes about two weeks of tickets: someone creates the repo, copies a pipeline from another repo, asks for DNS, a secret, a queue and a dashboard.
+You've joined the platform team at Linkly, a scale-up with six product squads. Every new service takes about two weeks of tickets and waiting between teams.
 
 The CTO has set one goal for the quarter: **a developer asks for a new service and, within 30 minutes, it's live on HTTPS with a dashboard. Any AWS resources it needs come through a reviewed pull request. No tickets, no clicking in the console.**
 
 You build that paved road.
+
+To understand the problem, start with [linkly/company.md](linkly/company.md) and what people told us in [linkly/interviews.md](linkly/interviews.md).
 
 ---
 
