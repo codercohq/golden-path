@@ -14,6 +14,11 @@ Read the [README](README.md) first. It is the brief.
 
 | When | What |
 |---|---|
+| Sunday before week 1 | Kick-off |
+| Monday, week 1 | Design your architecture |
+| Tuesday, week 1, by 3pm | Submit your architecture diagram and reasoning |
+| Wednesday, week 1 | Architecture feedback at standup (a longer one). Sprint 1 starts |
+| Sunday, week 1 | Sprint 1 ends. From here, sprints run Sunday to Sunday |
 | Tuesday, week 4 | Working product |
 | Sunday, week 4 | Code freeze |
 | After freeze | Showcase, rebuilt from frozen code |
