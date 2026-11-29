@@ -37,7 +37,7 @@ You build that paved road.
 - **Package promotion:** each image is built once, then the same image is promoted from `dev` to `prod`. No rebuilding per environment
 - **Tagging:** every AWS resource is tagged with its team, service, environment and cost centre, so you can show what each team spends
 - **Supply chain security:** images are scanned and a critical vulnerability blocks the deploy, each image has an SBOM (a list of everything inside it), and third-party actions are pinned. Be ready to explain how you would add image signing
-- **Observability:** a Grafana dashboard and alerts for every service
+- **Observability:** a Grafana dashboard and alerts for every service. *Optional:* application performance monitoring (APM) with tracing, for example OpenTelemetry, so you can follow a single request through your services
 - **Tear-down:** a script that removes everything between sessions and proves nothing is still billing
 
 ---
